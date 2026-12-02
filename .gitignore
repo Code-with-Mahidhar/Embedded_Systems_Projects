@@ -1,0 +1,19 @@
+# SQLite databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Environment variables and credentials
+.env
+.env.*
+
+# Arduino build files
+*.elf
+*.bin
+*.hex

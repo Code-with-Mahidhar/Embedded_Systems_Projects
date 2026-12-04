@@ -1,19 +1,26 @@
+<a id="top"></a>
+
 <div align="center">
 
 # ⚡ Embedded Systems Projects
 
-### Practical Work in Microcontrollers · Firmware · Hardware Interfacing · IoT
+### Microcontrollers · Firmware · Hardware Interfacing · IoT
 
 <p>
   <img src="https://img.shields.io/badge/FOCUS-EMBEDDED%20SYSTEMS-145DA0?style=for-the-badge" alt="Embedded Systems" />
   <img src="https://img.shields.io/badge/MCU-ESP32%20%7C%20ARDUINO-00979D?style=for-the-badge&logo=arduino&logoColor=white" alt="ESP32 and Arduino" />
   <img src="https://img.shields.io/badge/FIRMWARE-EMBEDDED%20C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="Embedded C++" />
-  <img src="https://img.shields.io/badge/TOOLS-PYTHON%20%7C%20GITHUB-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python and GitHub" />
+  <img src="https://img.shields.io/badge/BACKEND-PYTHON%20%7C%20FLASK-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python and Flask" />
 </p>
 
-**Building and documenting hardware–software projects through hands-on development.**
+**Hardware–software projects, built by hand, tested on real boards, and fully documented.**
 
-[Project Showcase](#-project-showcase) · [Repository Layout](#-repository-layout) · [Technology Stack](#-technology-stack) · [About](#-about)
+<a href="#-project-showcase"><kbd> 🚀 Projects </kbd></a>&nbsp;
+<a href="#-how-it-works"><kbd> 🧭 How it works </kbd></a>&nbsp;
+<a href="#-build-it-yourself"><kbd> 🛠️ Build it </kbd></a>&nbsp;
+<a href="#-repository-layout"><kbd> 🗂️ Layout </kbd></a>&nbsp;
+<a href="#-technology-stack"><kbd> 🧰 Stack </kbd></a>&nbsp;
+<a href="#-about"><kbd> 👨‍💻 About </kbd></a>
 
 </div>
 
@@ -21,257 +28,457 @@
 
 ## 👋 About This Repository
 
-This repository is my **Embedded Systems project portfolio**, bringing together practical work involving microcontrollers, firmware development, electronic components, communication interfaces, and IoT applications.
+This is my **embedded systems portfolio**. It collects practical work with microcontrollers, firmware, electronic components, communication interfaces and IoT applications.
 
-Projects are maintained in individual folders. Each project has its own documentation and supporting files, making it easier to understand, build, test, and improve independently.
+Each project lives in its own folder with its own code, wiring, diagrams and test evidence, so you can understand, build and test it on its own.
 
-<details open>
-<summary><b>🧭 Navigate this portfolio</b></summary>
-
-| Section | What you'll find |
-|---|---|
-| [Project Showcase](#-project-showcase) | Current projects and their documentation |
-| [Repository Layout](#-repository-layout) | How the project files are organized |
-| [Technology Stack](#-technology-stack) | Tools and technologies used in the portfolio |
-| [Development Areas](#-development-areas) | Embedded topics explored through projects |
-| [Adding a Project](#-adding-a-project) | A reusable structure for future work |
-| [About](#-about) | Portfolio owner and focus |
-
-</details>
+<table>
+<tr>
+<td align="center" width="25%"><b>1</b><br/><sub>Project</sub></td>
+<td align="center" width="25%"><b>5</b><br/><sub>Firmware stages</sub></td>
+<td align="center" width="25%"><b>4</b><br/><sub>Interfaces · SPI · I²C · GPIO · Wi-Fi</sub></td>
+<td align="center" width="25%"><b>15</b><br/><sub>Test photos and screenshots</sub></td>
+</tr>
+</table>
 
 ---
 
 ## 🚀 Project Showcase
 
-> **Current portfolio project**
-
 ### 01 · ESP32 RFID Monitoring System
 
-<details open>
-<summary><b>ESP32 · MFRC522 · LCD · LED · Buzzer · Python Flask</b></summary>
-
 <p>
-  <img src="https://img.shields.io/badge/CONTROLLER-ESP32-red?style=flat-square&logo=espressif&logoColor=white" alt="ESP32" />
-  <img src="https://img.shields.io/badge/RFID-MFRC522-blue?style=flat-square" alt="MFRC522" />
-  <img src="https://img.shields.io/badge/INTERFACES-SPI%20%7C%20I2C-informational?style=flat-square" alt="SPI and I2C" />
-  <img src="https://img.shields.io/badge/NETWORK-Wi--Fi-green?style=flat-square&logo=wifi&logoColor=white" alt="Wi-Fi" />
-  <img src="https://img.shields.io/badge/BACKEND-Flask-black?style=flat-square&logo=flask&logoColor=white" alt="Flask" />
+  <img src="https://img.shields.io/badge/CONTROLLER-ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white" alt="ESP32" />
+  <img src="https://img.shields.io/badge/RFID-MFRC522-2563EB?style=flat-square" alt="MFRC522" />
+  <img src="https://img.shields.io/badge/INTERFACES-SPI%20%7C%20I2C-7C3AED?style=flat-square" alt="SPI and I2C" />
+  <img src="https://img.shields.io/badge/NETWORK-Wi--Fi%20%7C%20HTTP-16A34A?style=flat-square&logo=wifi&logoColor=white" alt="Wi-Fi" />
+  <img src="https://img.shields.io/badge/BACKEND-Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask" />
   <img src="https://img.shields.io/badge/DATABASE-SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
+  <img src="https://img.shields.io/badge/STATUS-WORKING-success?style=flat-square" alt="Working" />
 </p>
 
-**Project overview**
+> Tap an RFID card. The **ESP32** reads its UID through an **MFRC522** reader and confirms it on a **16×2 LCD**, an **LED** and a **buzzer**. It then sends the scan over **Wi-Fi** to a **Python Flask** server, which saves it in **SQLite** and shows it on a **live dashboard**.
 
-An RFID monitoring system built using an ESP32 and MFRC522 reader. The ESP32 reads card information and sends scan data over a local Wi-Fi network to a Python Flask dashboard. The application processes the incoming data and maintains scan records in an SQLite database.
+<div align="center">
+  <img src="./Esp32_RFID_RC522_local_dashboard/Diagrams/system-architecture.png" alt="System architecture: RFID card → RC522 → ESP32 → Wi-Fi HTTP POST → Flask API → SQLite → live dashboard" width="100%" />
+</div>
 
-**Hardware and software**
+#### ✨ Features
 
-| Category | Components |
-|---|---|
-| Controller | ESP32 development board |
-| RFID | MFRC522 reader and RFID cards/tags |
-| User feedback | 16×2 I2C LCD, LED, active buzzer |
-| Firmware | Arduino framework, Embedded C++ |
-| Communication | SPI, I2C, Wi-Fi, HTTP |
-| Dashboard | Python, Flask |
-| Database | SQLite |
+| | Feature | Details |
+|:-:|---|---|
+| 🪪 | **RFID reading** | UID and card type (e.g. MIFARE 1KB) read over SPI |
+| 🔁 | **Duplicate filter** | The same card is ignored if scanned again within 2 s |
+| 📟 | **LCD status** | Wi-Fi state, card UID and upload result on a 16×2 I²C display |
+| 💡 | **LED + buzzer feedback** | LED on for 2 s per card. Beeps: 1 = new card, 2 = saved, 3 = failed |
+| 📶 | **Self-healing Wi-Fi** | Non-blocking reconnect every 10 s with a 20 s timeout |
+| 🌐 | **REST API** | `POST /api/scan` validates the UID format and size before saving |
+| 🗄️ | **Permanent history** | Every scan is stored in `rfid_scans.db` (SQLite) |
+| 📊 | **Live dashboard** | Auto-refresh every 1.5 s, search by UID or type, CSV export |
 
-**Implemented system functions**
+#### 📸 Real build
 
-- RFID card detection and UID extraction.
-- Card information transfer from ESP32 to a local Flask application.
-- HTTP-based communication using a local network.
-- LCD status display and LED/buzzer feedback.
-- Scan record handling through the dashboard.
-
-**Explore the project**
+<table>
+<tr>
+<td width="50%"><img src="./Esp32_RFID_RC522_local_dashboard/Hardware_Connections/IMG_20261201_205634.jpg" alt="Breadboard build with ESP32, RC522 and LCD" /></td>
+<td width="50%"><img src="./Esp32_RFID_RC522_local_dashboard/Serial_Monitor_python_Dashboard_Outputs/IMG_20261201_205516.jpg" alt="Flask RFID dashboard in the browser" /></td>
+</tr>
+<tr>
+<td align="center"><sub><b>Hardware</b> · ESP32 + RC522 + 16×2 LCD</sub></td>
+<td align="center"><sub><b>Dashboard</b> · live scan history at localhost:5000</sub></td>
+</tr>
+<tr>
+<td width="50%"><img src="./Esp32_RFID_RC522_local_dashboard/Hardware_Connections/IMG_20261201_091852.jpg" alt="LCD showing Wi-Fi connected, ready to scan" /></td>
+<td width="50%"><img src="./Esp32_RFID_RC522_local_dashboard/Serial_Monitor_python_Dashboard_Outputs/IMG_20261201_210508.jpg" alt="Arduino serial monitor output" /></td>
+</tr>
+<tr>
+<td align="center"><sub><b>LCD</b> · live status messages</sub></td>
+<td align="center"><sub><b>Serial monitor</b> · scan and upload log</sub></td>
+</tr>
+</table>
 
 <div align="center">
 
-➡️ **[OPEN ESP32 RFID PROJECT DOCUMENTATION](./Esp32_RFID_RC522_local_dashboard/)**
+➡️ **[OPEN THE FULL PROJECT FOLDER](./Esp32_RFID_RC522_local_dashboard/)**
 
 </div>
 
+<p align="right"><a href="#top">⬆ back to top</a></p>
+
+---
+
+## 🧭 How It Works
+
+> [!TIP]
+> Click any section below to expand it. The Mermaid charts are drawn live by GitHub.
+
+<details open>
+<summary><b>🔌 Circuit diagram and pin map</b></summary>
+<br/>
+
+<div align="center">
+  <img src="./Esp32_RFID_RC522_local_dashboard/Diagrams/circuit-diagram.png" alt="Circuit diagram: ESP32 DevKit V1 with RC522 on SPI, LCD on I2C, LED on GPIO 22 and buzzer on GPIO 21" width="100%" />
+</div>
+
+| Module | Module pin | ESP32 pin | Bus |
+|---|---|---|:-:|
+| RC522 | SDA / SS | `GPIO 4` | SPI |
+| RC522 | SCK | `GPIO 18` | SPI |
+| RC522 | MOSI | `GPIO 23` | SPI |
+| RC522 | MISO | `GPIO 19` | SPI |
+| RC522 | RST | `GPIO 2` | GPIO |
+| RC522 | 3.3V / GND | `3V3` / `GND` | Power |
+| 16×2 LCD (I²C, `0x27`) | SDA / SCL | `GPIO 32` / `GPIO 33` | I²C |
+| LED | Anode → 220 Ω | `GPIO 22` | GPIO |
+| Active buzzer | + | `GPIO 21` | GPIO |
+
+> [!WARNING]
+> The RC522 is a **3.3 V** module. Powering it from 5 V can damage it.
+
+</details>
+
 <details>
-<summary><b>System communication flow</b></summary>
+<summary><b>⚙️ Firmware flowchart (ESP32)</b></summary>
+<br/>
+
+<div align="center">
+  <img src="./Esp32_RFID_RC522_local_dashboard/Diagrams/firmware-flowchart.png" alt="Firmware flowchart: setup, Wi-Fi maintenance, card read, duplicate check, HTTP upload and feedback" width="90%" />
+</div>
+
+</details>
+
+<details>
+<summary><b>🔄 One scan, end to end (sequence)</b></summary>
+<br/>
 
 ```mermaid
-flowchart LR
-    A["RFID Card"] --> B["MFRC522 Reader"]
-    B --> C["ESP32 Firmware"]
-    C --> D["Wi-Fi / HTTP"]
-    D --> E["Python Flask API"]
-    E --> F[("SQLite Database")]
-    E --> G["Local Dashboard"]
-    C --> H["LCD · LED · Buzzer"]
+sequenceDiagram
+    autonumber
+    actor U as 👤 User
+    participant R as RC522
+    participant E as ESP32
+    participant F as Flask API
+    participant D as SQLite
+    participant B as Dashboard
+
+    U->>R: Tap RFID card
+    R->>E: UID + SAK (SPI)
+    E->>E: LED on · LCD "CARD DETECTED" · beep ×1
+    alt Same UID within 2 s
+        E->>E: LCD "DUPLICATE CARD" · ignore
+    else New scan
+        E->>F: POST /api/scan {uid, card_type, uid_size, device}
+        F->>F: Validate UID format + size
+        F->>D: INSERT INTO scans
+        F-->>E: 201 Created
+        E->>E: LCD "UPLOAD SUCCESS" · beep ×2
+    end
+    loop every 1.5 s
+        B->>F: GET /api/scans + /api/stats
+        F->>D: SELECT newest first
+        F-->>B: JSON → table and stats update
+    end
 ```
 
 </details>
+
+<details>
+<summary><b>📶 Wi-Fi connection manager (state machine)</b></summary>
+<br/>
+
+```mermaid
+stateDiagram-v2
+    direction LR
+    [*] --> Connecting: boot
+    Connecting --> Connected: WL_CONNECTED
+    Connecting --> Failed: 20 s timeout
+    Failed --> Connecting: retry after 10 s
+    Connected --> Lost: link drops
+    Lost --> Connecting: retry after 10 s
+    Connected --> Connected: scans upload
+
+    note right of Connected: LCD shows WIFI CONNECTED / READY TO SCAN
+```
+
 </details>
+
+<details>
+<summary><b>🌐 Flask API: request validation</b></summary>
+<br/>
+
+```mermaid
+flowchart TD
+    A([POST /api/scan]) --> B{JSON object?}
+    B -- no --> X1[/400 · Expected JSON body/]
+    B -- yes --> C{UID = hex pairs<br/>AA:BB:CC:DD?}
+    C -- no --> X2[/400 · Invalid RFID UID/]
+    C -- yes --> D{≤ 10 bytes?}
+    D -- no --> X3[/400 · UID is too long/]
+    D -- yes --> E{uid_size integer<br/>and matches UID?}
+    E -- no --> X4[/400 · uid_size mismatch/]
+    E -- yes --> F[Add local timestamp]
+    F --> G[(INSERT into rfid_scans.db)]
+    G --> H([201 · status: saved])
+
+    classDef ok fill:#f0fdf4,stroke:#22c55e,color:#15803d
+    classDef bad fill:#fef2f2,stroke:#ef4444,color:#b91c1c
+    class H,G ok
+    class X1,X2,X3,X4 bad
+```
+
+| Method | Endpoint | Purpose |
+|:-:|---|---|
+| `GET` | `/` | Live dashboard page |
+| `POST` | `/api/scan` | Receive a scan from the ESP32 |
+| `GET` | `/api/scans?limit=200` | Scan history, newest first (max 1000) |
+| `GET` | `/api/stats` | Total scans, unique cards, latest scan time |
+| `GET` | `/health` | Health check |
+
+</details>
+
+<details>
+<summary><b>🔔 LCD and buzzer feedback reference</b></summary>
+<br/>
+
+| Event | LCD line 1 | LCD line 2 | Buzzer |
+|---|---|---|:-:|
+| Power on | `RFID SYSTEM` | `INITIALIZING...` | 🔊 |
+| Wi-Fi ready | `WIFI CONNECTED` | `READY TO SCAN` | — |
+| Card tapped | `CARD DETECTED` | card UID | 🔊 |
+| Duplicate (< 2 s) | `DUPLICATE CARD` | `SCAN IGNORED` | 🔊 |
+| Saved | `UPLOAD SUCCESS` | `DATA SAVED!` | 🔊🔊 |
+| No Wi-Fi | `UPLOAD FAILED` | `NO WIFI` | 🔊🔊🔊 |
+| Server error | `SERVER ERROR` / `UPLOAD FAILED` | `HTTP <code>` / `CHECK SERVER` | 🔊🔊🔊 |
+| Reader missing | `RC522 ERROR` | `CHECK WIRING` | — (halts) |
+
+</details>
+
+<details>
+<summary><b>🪜 Firmware stages: built step by step</b></summary>
+<br/>
+
+The project was developed in stages. Each sketch adds one feature to the last.
+
+| # | Sketch | Adds |
+|:-:|---|---|
+| 1 | [`Esp32s3_RFID_Rc522`](./Esp32_RFID_RC522_local_dashboard/Arduino_Codes/Esp32s3_RFID_Rc522/) | RC522 read → Serial Monitor |
+| 2 | [`…_python_flask_localhost`](./Esp32_RFID_RC522_local_dashboard/Arduino_Codes/Esp32s3_RFID_Rc522_python_flask_localhost/) | Wi-Fi + HTTP upload to Flask |
+| 3 | [`…_LED_python_flask_localhost`](./Esp32_RFID_RC522_local_dashboard/Arduino_Codes/Esp32s3_RFID_Rc522_LED_python_flask_localhost/) | LED indicator (FreeRTOS timer) |
+| 4 | [`…_LED_LCD_python_flask_localhost`](./Esp32_RFID_RC522_local_dashboard/Arduino_Codes/Esp32s3_RFID_Rc522_LED_LCD_python_flask_localhost/) | 16×2 I²C LCD status |
+| 5 | [`…_LED_LCD_Buzzer_python_flask_localhost`](./Esp32_RFID_RC522_local_dashboard/Arduino_Codes/Esp32s3_RFID_Rc522_LED_LCD_Buzzer_python_flask_localhost/) | Buzzer patterns · **full build** |
+
+</details>
+
+<p align="right"><a href="#top">⬆ back to top</a></p>
+
+---
+
+## 🛠️ Build It Yourself
+
+<details>
+<summary><b>🧾 Parts list</b></summary>
+<br/>
+
+| Qty | Part | Notes |
+|:-:|---|---|
+| 1 | ESP32 DevKit V1 (30-pin) | Any ESP32 dev board works if you remap pins |
+| 1 | MFRC522 (RC522) RFID module | Comes with a card and key tag |
+| 1 | 16×2 LCD with I²C backpack | Address `0x27` or `0x3F` |
+| 1 | LED + 220 Ω resistor | Scan indicator |
+| 1 | Active buzzer (3.3 V, low current) | Use a transistor for louder buzzers |
+| — | Breadboard, jumper wires, USB cable | |
+
+</details>
+
+<details>
+<summary><b>1️⃣ Flash the ESP32</b></summary>
+<br/>
+
+1. Install the **ESP32 board package** in the Arduino IDE.
+2. Install the libraries **MFRC522** and **LiquidCrystal I2C** from the Library Manager.
+3. Open the full-build sketch and edit these lines:
+
+```cpp
+const char* WIFI_SSID     = "your-wifi-name";
+const char* WIFI_PASSWORD = "your-wifi-password";
+const char* SERVER_URL    = "http://<your-PC-IP>:5000/api/scan";
+```
+
+4. Select **ESP32 Dev Module**, then upload. Open the Serial Monitor at `115200` baud.
+
+</details>
+
+<details>
+<summary><b>2️⃣ Run the dashboard</b></summary>
+<br/>
+
+```bash
+pip install flask
+cd Esp32_RFID_RC522_local_dashboard/Python_Flask_Dashboard
+python rfid_dashboard.py
+```
+
+Open <kbd>http://localhost:5000</kbd>. The database file `rfid_scans.db` is created next to the script.
+
+> [!NOTE]
+> The PC and the ESP32 must be on the **same Wi-Fi network**. Find your PC's IP with `ipconfig` (Windows) or `ip a` (Linux).
+
+</details>
+
+<details>
+<summary><b>🩺 Troubleshooting</b></summary>
+<br/>
+
+| Symptom | Likely cause | Fix |
+|---|---|---|
+| LCD shows `RC522 ERROR` | Wiring or power | Check the SPI pins and that RC522 is on **3.3 V** |
+| LCD blank or only blocks | Contrast or address | Turn the backpack pot; try `0x3F` |
+| `UPLOAD FAILED / CHECK SERVER` | PC unreachable | Check the PC IP and that Flask is running; allow port **5000** in Windows Firewall |
+| `UPLOAD FAILED / NO WIFI` | Wrong credentials | Check SSID/password (2.4 GHz only) |
+| `SERVER ERROR / HTTP 400` | Invalid payload | Check the Flask console for the error message |
+
+</details>
+
+<p align="right"><a href="#top">⬆ back to top</a></p>
 
 ---
 
 ## 🗂️ Repository Layout
 
-Each project is kept in a dedicated directory. The root `README.md` acts as the portfolio index, while each project-level `README.md` explains that project's implementation.
+Each project has its own folder. This root `README.md` is the portfolio index.
 
 ```text
 Embedded_Systems_Projects/
-│
 ├── README.md
-│
 └── Esp32_RFID_RC522_local_dashboard/
-    ├── README.md
-    ├── Arduino_Codes/
-    │   └── README.md
-    ├── Hardware_Connections/
-    │   └── README.md
-    ├── Python_Flask_Dashboard/
-    │   └── README.md
-    └── Serial_Monitor_python_Dashboard_Outputs/
-        └── README.md
+    ├── Arduino_Codes/                          # 5 firmware stages (Arduino / C++)
+    ├── Diagrams/                               # architecture, circuit, flowchart (PNG + SVG)
+    ├── Hardware_Connections/                   # photos of the real build
+    ├── Python_Flask_Dashboard/                 # rfid_dashboard.py (Flask + SQLite)
+    └── Serial_Monitor_python_Dashboard_Outputs/ # test evidence
 ```
-
-<sub>Folder names shown here should match the names in the repository. Add new project folders at the same level as the RFID project folder.</sub>
 
 ---
 
 ## 🧰 Technology Stack
 
-The following table summarizes technologies used in the current RFID project and the broader areas represented by this portfolio. Refer to each project's documentation for its exact dependencies.
+<div align="center">
+
+<img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32" />
+<img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino" />
+<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+<img src="https://img.shields.io/badge/FreeRTOS-5A9E3B?style=for-the-badge" alt="FreeRTOS" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
+<img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+
+</div>
 
 | Area | Technologies |
 |---|---|
 | Microcontrollers | ESP32 |
-| Firmware development | Embedded C++, Arduino framework |
-| Hardware interfaces | GPIO, SPI, I2C |
-| Wireless communication | Wi-Fi |
-| Application protocol | HTTP, JSON |
-| Backend development | Python, Flask |
-| Data storage | SQLite |
-| Development tools | Arduino IDE, Python |
-| Version control | Git, GitHub |
+| Firmware | Embedded C++, Arduino framework, FreeRTOS software timers |
+| Hardware interfaces | GPIO, SPI, I²C |
+| Connectivity | Wi-Fi, HTTP, JSON |
+| Backend and data | Python, Flask, SQLite |
+| Tools | Arduino IDE, Python, Git, GitHub |
 
 ---
 
 ## 🧠 Development Areas
 
-<details>
-<summary><b>01 · Microcontroller & Firmware Development</b></summary>
+<table>
+<tr>
+<td width="50%" valign="top">
 
+**🔧 Microcontroller and firmware**
 - Microcontroller programming
 - Embedded C/C++ development
-- Peripheral initialization and control
+- Peripheral initialisation and control
 - Firmware debugging and testing
 
-</details>
+</td>
+<td width="50%" valign="top">
 
-<details>
-<summary><b>02 · Hardware Interfacing</b></summary>
+**🔌 Hardware interfacing**
+- GPIO input and output
+- SPI and I²C communication
+- Sensor, display and module integration
+- Circuit connections and validation
 
-- GPIO-based input and output
-- SPI and I2C communication
-- Sensor, display, and module integration
-- Circuit connections and hardware validation
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-</details>
-
-<details>
-<summary><b>03 · Embedded Connectivity & IoT</b></summary>
-
+**📡 Connectivity and IoT**
 - Wi-Fi connectivity
-- HTTP-based device communication
+- HTTP device communication
 - Embedded-to-application data exchange
-- Local monitoring and dashboard integration
+- Local monitoring dashboards
 
-</details>
+</td>
+<td width="50%" valign="top">
 
-<details>
-<summary><b>04 · Testing & Documentation</b></summary>
-
+**🧪 Testing and documentation**
 - Functional testing
 - Serial output analysis
 - Hardware troubleshooting
-- Circuit diagrams and project documentation
+- Circuit diagrams and flowcharts
 
-</details>
+</td>
+</tr>
+</table>
 
 ---
 
 ## ➕ Adding a Project
 
-New projects can be added without changing the existing project structure.
+<details>
+<summary><b>Steps and a reusable template</b></summary>
+<br/>
 
 1. Create a new project folder in the repository root.
-2. Add a project-specific `README.md`.
-3. Organize firmware, hardware documents, software, and test evidence into relevant subfolders.
-4. Add a new entry in the **Project Showcase** section above.
-5. Link the entry to its folder using a relative GitHub link.
-
-<details>
-<summary><b>Reusable project entry template</b></summary>
-
-Copy and customize this Markdown for the next project:
+2. Add a project `README.md` and a `Diagrams/` folder.
+3. Put firmware, hardware photos, software and test evidence in subfolders.
+4. Add an entry to the **Project Showcase** above, linked with a relative path.
 
 ```md
 ### 02 · Project Name
 
-<details>
-<summary><b>Controller · Main components · Application</b></summary>
+<p>
+  <img src="https://img.shields.io/badge/CONTROLLER-NAME-blue?style=flat-square" alt="Controller" />
+</p>
 
-**Project overview**
+> One-paragraph summary of what it does.
 
-Describe the purpose and operation of the project.
+<img src="./Your_Project_Folder/Diagrams/system-architecture.png" width="100%" />
 
-**Hardware and software**
+| | Feature | Details |
+|:-:|---|---|
+| 🔹 | Feature 1 | … |
 
-- Controller:
-- Sensors / modules:
-- Communication:
-- Programming language:
-- Software / tools:
-
-**Key functions**
-
-- Feature 1
-- Feature 2
-- Feature 3
-
-**Explore the project**
-
-➡️ [OPEN PROJECT DOCUMENTATION](./Your_Project_Folder/)
-
-</details>
+➡️ **[OPEN PROJECT FOLDER](./Your_Project_Folder/)**
 ```
 
 </details>
 
 ---
 
-## 📚 Project Documentation Approach
-
-Each project should provide the information needed to understand and reproduce its work, where applicable:
-
-- Project overview and objectives
-- Hardware list and connection details
-- Firmware and application source code
-- System architecture or workflow
-- Installation and configuration instructions
-- Test results, screenshots, and demonstration evidence
-- Troubleshooting information
-
----
-
 ## 👨‍💻 About
-
-**Mahidhar Reddy**  
-*Embedded Systems · Microcontrollers · Firmware Development · Hardware Interfacing · IoT*
-
-This repository documents my hands-on learning and development in embedded systems. It brings together hardware and software work, with an emphasis on practical implementation, clear documentation, and continuous improvement.
 
 <div align="center">
 
+**Mahidhar Reddy**<br/>
+<sub>Embedded Systems · Microcontrollers · Firmware Development · Hardware Interfacing · IoT</sub>
+
+This repository documents my hands-on work in embedded systems, with a focus on practical builds, clear documentation and steady improvement.
+
 [![GitHub Profile](https://img.shields.io/badge/VIEW%20GITHUB%20PROFILE-Code--with--Mahidhar-181717?style=for-the-badge&logo=github)](https://github.com/Code-with-Mahidhar)
 
-**Thanks for visiting!**
+⭐ **If you found this useful, consider starring the repo!**
+
+<sub><a href="#top">⬆ back to top</a></sub>
 
 </div>

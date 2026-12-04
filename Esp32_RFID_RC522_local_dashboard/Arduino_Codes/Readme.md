@@ -1,42 +1,42 @@
 # 🔧 Arduino Firmware – ESP32 RFID Monitoring System
 
 <p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Platform-ESP32-red?style=for-the-badge&logo=espressif&logoColor=white](https://img.shields.io/badge/Platform-ESP32-red?style=for-the-badge\&logo=espressif\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Language-Embedded%20C%2B%2B-blue?style=for-the-badge&logo=cplusplus&logoColor=white](https://img.shields.io/badge/Language-Embedded%20C%2B%2B-blue?style=for-the-badge\&logo=cplusplus\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/IDE-Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white](https://img.shields.io/badge/IDE-Arduino-00979D?style=for-the-badge\&logo=arduino\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Communication-Wi--Fi-green?style=for-the-badge&logo=wifi&logoColor=white](https://img.shields.io/badge/Communication-Wi--Fi-green?style=for-the-badge\&logo=wifi\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Protocol-HTTP%20%2F%20JSON-orange?style=for-the-badge](https://img.shields.io/badge/Protocol-HTTP%20%2F%20JSON-orange?style=for-the-badge)" />
-\</p>
+  <img src="https://img.shields.io/badge/Platform-ESP32-red?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32 platform" />
+  <img src="https://img.shields.io/badge/Language-Embedded%20C%2B%2B-blue?style=for-the-badge&logo=cplusplus&logoColor=white" alt="Embedded C++" />
+  <img src="https://img.shields.io/badge/IDE-Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino IDE" />
+  <img src="https://img.shields.io/badge/Communication-Wi--Fi-green?style=for-the-badge&logo=wifi&logoColor=white" alt="Wi-Fi communication" />
+  <img src="https://img.shields.io/badge/Protocol-HTTP%20%2F%20JSON-orange?style=for-the-badge" alt="HTTP and JSON" />
+</p>
 
-\<p align="center">
-&#x20; \<b>ESP32 Firmware Development | RFID Interfacing | Wireless Communication | Hardware Control\</b>
-\</p>
+<p align="center">
+  <b>ESP32 Firmware Development | RFID Interfacing | Wireless Communication | Hardware Control</b>
+</p>
 
 ---
 
 ## 📑 Table of Contents
 
-\<details open>
-\<summary>\<b>📂 Explore Firmware Documentation\</b>\</summary>
+<details open>
+<summary><b>📂 Explore Firmware Documentation</b> — click to collapse or expand</summary>
 
-- [Overview](#-overview)
-- [Hardware Interfacing](#-hardware-interfacing)
-- [Software and Libraries](#-software-and-libraries)
-- [Firmware Architecture](#-firmware-architecture)
-- [Firmware Features](#-firmware-features)
-- [RFID Scanning Workflow](#-rfid-scanning-workflow)
-- [Hardware Feedback System](#-hardware-feedback-system)
-- [Wi-Fi and Flask Communication](#-wi-fi-and-flask-communication)
-- [Duplicate Scan Prevention](#-duplicate-scan-prevention)
-- [Configuration](#-configuration)
-- [Installation and Upload](#-installation-and-upload)
-- [Testing and Verification](#-testing-and-verification)
-- [Troubleshooting](#-troubleshooting)
-- [Project Structure](#-project-structure)
-- [Related Project Documentation](#-related-project-documentation)
-- [Author](#-author)
+1. [Overview](#-overview)
+2. [Hardware Interfacing](#-hardware-interfacing)
+3. [Software and Libraries](#-software-and-libraries)
+4. [Firmware Architecture](#️-firmware-architecture)
+5. [Firmware Features](#️-firmware-features)
+6. [RFID Scanning Workflow](#-rfid-scanning-workflow)
+7. [Hardware Feedback System](#-hardware-feedback-system)
+8. [Wi-Fi and Flask Communication](#-wi-fi-and-flask-communication)
+9. [Duplicate Scan Prevention](#️-duplicate-scan-prevention)
+10. [Configuration](#️-configuration)
+11. [Installation and Upload](#-installation-and-upload)
+12. [Testing and Verification](#-testing-and-verification)
+13. [Troubleshooting](#️-troubleshooting)
+14. [Project Structure](#-project-structure)
+15. [Related Project Documentation](#-related-project-documentation)
+16. [Author](#-author)
 
-\</details>
+</details>
 
 ---
 
@@ -70,24 +70,24 @@ The firmware also manages hardware feedback, duplicate scan prevention, Wi-Fi co
 
 The firmware integrates five major hardware components with the ESP32 development board.
 
-| S.No | Hardware Component  | Interface       | Function                 |
-| ---- | ------------------- | --------------- | ------------------------ |
-| 1    | ESP32 DevKit V1     | Main Controller | System control           |
-| 2    | MFRC522 RFID Reader | SPI             | RFID card identification |
-| 3    | 16×2 I2C LCD        | I2C             | Status and UID display   |
-| 4    | LED Indicator       | GPIO            | Visual feedback          |
-| 5    | Active Buzzer       | GPIO            | Audio feedback           |
+| S.No | Hardware Component | Interface | Function |
+|---:|---|---|---|
+| 1 | ESP32 DevKit V1 | Main controller | System control |
+| 2 | MFRC522 RFID Reader | SPI | RFID card identification |
+| 3 | 16×2 I2C LCD | I2C | Status and UID display |
+| 4 | LED Indicator | GPIO | Visual feedback |
+| 5 | Active Buzzer | GPIO | Audio feedback |
 
 ### Communication Interfaces
 
-| Interface | Purpose                                  |
-| --------- | ---------------------------------------- |
-| SPI       | Communication between ESP32 and MFRC522  |
-| I2C       | Communication between ESP32 and LCD      |
-| GPIO      | LED and buzzer control                   |
-| Wi-Fi     | Wireless communication with Flask server |
-| HTTP      | RFID data transmission                   |
-| JSON      | Structured data exchange                 |
+| Interface | Purpose |
+|---|---|
+| SPI | Communication between ESP32 and MFRC522 |
+| I2C | Communication between ESP32 and LCD |
+| GPIO | LED and buzzer control |
+| Wi-Fi | Wireless communication with Flask server |
+| HTTP | RFID data transmission |
+| JSON | Structured data exchange |
 
 For exact GPIO assignments and wiring details, refer to the [Hardware Connections](../Hardware_Connections/) documentation.
 
@@ -97,17 +97,17 @@ For exact GPIO assignments and wiring details, refer to the [Hardware Connection
 
 ### Development Environment
 
-| Software / Technology | Purpose                            |
-| --------------------- | ---------------------------------- |
-| Arduino IDE           | Firmware development and uploading |
-| ESP32 Board Package   | ESP32 compilation and programming  |
-| Embedded C++          | Firmware implementation            |
-| FreeRTOS              | Software timer management          |
-| SPI                   | RFID communication                 |
-| Wire / I2C            | LCD communication                  |
-| WiFi                  | Wireless connectivity              |
-| HTTPClient            | HTTP communication                 |
-| ArduinoJson (if used) | JSON data handling                 |
+| Software / Technology | Purpose |
+|---|---|
+| Arduino IDE | Firmware development and uploading |
+| ESP32 Board Package | ESP32 compilation and programming |
+| Embedded C++ | Firmware implementation |
+| FreeRTOS | Software timer management |
+| SPI | RFID communication |
+| Wire / I2C | LCD communication |
+| WiFi | Wireless connectivity |
+| HTTPClient | HTTP communication |
+| ArduinoJson (if used) | JSON data handling |
 
 ### Hardware Libraries
 
@@ -129,32 +129,24 @@ flowchart TD
     B --> C["Initialize RFID Reader"]
     C --> D["Initialize LCD, LED and Buzzer"]
     D --> E["Connect to Wi-Fi"]
-
     E --> F{"Wi-Fi Connected?"}
     F -->|No| G["Attempt Reconnection"]
     G --> F
-
     F -->|Yes| H["System Ready"]
     H --> I["Check RFID Card"]
-
     I --> J{"Card Detected?"}
     J -->|No| I
     J -->|Yes| K["Read RFID UID"]
-
     K --> L["Identify Card Type and UID Size"]
     L --> M{"Duplicate Within 2 Seconds?"}
-
     M -->|Yes| N["Ignore Repeated Scan"]
     N --> I
-
     M -->|No| O["Activate LED and Buzzer"]
     O --> P["Prepare JSON Data"]
     P --> Q["Send HTTP POST Request"]
     Q --> R{"Upload Successful?"}
-
     R -->|Yes| S["LCD Success + Two Beeps"]
     R -->|No| T["LCD Error + Three Beeps"]
-
     S --> I
     T --> I
 ```
@@ -163,8 +155,8 @@ flowchart TD
 
 ## ⚙️ Firmware Features
 
-\<details>
-\<summary>\<b>01. RFID Reader Initialization\</b>\</summary>
+<details>
+<summary><b>01. RFID Reader Initialization</b></summary>
 
 The ESP32 initializes the MFRC522 RFID reader through SPI communication.
 
@@ -172,10 +164,10 @@ The reader continuously checks for nearby RFID cards and tags.
 
 When a card is detected, the firmware reads its UID for identification.
 
-\</details>
+</details>
 
-\<details>
-\<summary>\<b>02. RFID UID Extraction\</b>\</summary>
+<details>
+<summary><b>02. RFID UID Extraction</b></summary>
 
 When an RFID card is detected, the ESP32 extracts its unique identification number.
 
@@ -187,10 +179,10 @@ The firmware also identifies:
 
 This information is prepared for transmission to the Flask application.
 
-\</details>
+</details>
 
-\<details>
-\<summary>\<b>03. LCD Display Management\</b>\</summary>
+<details>
+<summary><b>03. LCD Display Management</b></summary>
 
 The 16×2 I2C LCD provides information about:
 
@@ -201,10 +193,10 @@ The 16×2 I2C LCD provides information about:
 - Data transmission status.
 - Upload success or failure.
 
-\</details>
+</details>
 
-\<details>
-\<summary>\<b>04. LED Control Using FreeRTOS Timer\</b>\</summary>
+<details>
+<summary><b>04. LED Control Using FreeRTOS Timer</b></summary>
 
 The LED indicator provides visual feedback whenever an RFID card is detected.
 
@@ -212,29 +204,29 @@ The LED automatically turns ON for approximately two seconds and then turns OFF 
 
 This avoids depending on a blocking delay for the LED timeout.
 
-\</details>
+</details>
 
-\<details>
-\<summary>\<b>05. Active Buzzer Control\</b>\</summary>
+<details>
+<summary><b>05. Active Buzzer Control</b></summary>
 
 The active buzzer generates audio feedback for different system operations.
 
-| Operation         | Buzzer Feedback   |
-| ----------------- | ----------------- |
-| Card Detection    | One short beep    |
-| Successful Upload | Two short beeps   |
-| Upload Failure    | Three short beeps |
+| Operation | Buzzer Feedback |
+|---|---|
+| Card Detection | One short beep |
+| Successful Upload | Two short beeps |
+| Upload Failure | Three short beeps |
 
-\</details>
+</details>
 
-\<details>
-\<summary>\<b>06. Wi-Fi Connectivity\</b>\</summary>
+<details>
+<summary><b>06. Wi-Fi Connectivity</b></summary>
 
 The ESP32 connects to the configured Wi-Fi network to communicate with the local Flask application.
 
 If the connection is lost, the firmware periodically attempts to reconnect.
 
-\</details>
+</details>
 
 ---
 
@@ -262,11 +254,11 @@ The firmware uses an LED, active buzzer, and LCD to provide real-time feedback d
 
 ### Feedback Summary
 
-| Hardware | Function            | Feedback                                           |
-| -------- | ------------------- | -------------------------------------------------- |
-| LED      | Visual indication   | Turns ON temporarily during card detection         |
-| Buzzer   | Audio indication    | Different beep patterns for scan and upload status |
-| LCD      | Information display | Shows system status, UID, and upload result        |
+| Hardware | Function | Feedback |
+|---|---|---|
+| LED | Visual indication | Turns ON temporarily during card detection |
+| Buzzer | Audio indication | Different beep patterns for scan and upload status |
+| LCD | Information display | Shows system status, UID, and upload result |
 
 ### LED Operation
 
@@ -288,14 +280,14 @@ The ESP32 communicates with the Python Flask application through a local Wi-Fi n
 
 ### Communication Configuration
 
-| Parameter     | Configuration                  |
-| ------------- | ------------------------------ |
-| Communication | Wi-Fi                          |
-| Protocol      | HTTP                           |
-| HTTP Method   | POST                           |
-| Endpoint      | `/api/scan`                    |
-| Data Format   | JSON                           |
-| Server        | Local Python Flask application |
+| Parameter | Configuration |
+|---|---|
+| Communication | Wi-Fi |
+| Protocol | HTTP |
+| HTTP Method | POST |
+| Endpoint | `/api/scan` |
+| Data Format | JSON |
+| Server | Local Python Flask application |
 
 ### Data Transmission Workflow
 
@@ -344,7 +336,7 @@ http://192.168.1.100:5000/api/scan
 
 Replace `192.168.1.100` with the actual IPv4 address of the computer running Flask.
 
-Do not use `localhost` or `127.0.0.1` in the ESP32 firmware for this connection.
+**Do not use `localhost` or `127.0.0.1` in the ESP32 firmware for this connection.**
 
 ---
 
@@ -380,42 +372,42 @@ flowchart TD
 
 Before uploading the firmware, verify the following configuration values in the Arduino source file.
 
-| Configuration      | Description                         |
-| ------------------ | ----------------------------------- |
-| Wi-Fi SSID         | Local wireless network name         |
-| Wi-Fi Password     | Network password                    |
-| Flask Server IP    | Computer's local IPv4 address       |
-| Flask Port         | Flask application port              |
-| API Endpoint       | `/api/scan`                         |
-| RFID SS Pin        | MFRC522 chip-select pin             |
-| RFID RST Pin       | MFRC522 reset pin                   |
-| LCD I2C Address    | I2C address of the LCD module       |
-| LED Pin            | LED GPIO assignment                 |
-| Buzzer Pin         | Active buzzer GPIO assignment       |
+| Configuration | Description |
+|---|---|
+| Wi-Fi SSID | Local wireless network name |
+| Wi-Fi Password | Network password |
+| Flask Server IP | Computer's local IPv4 address |
+| Flask Port | Flask application port |
+| API Endpoint | `/api/scan` |
+| RFID SS Pin | MFRC522 chip-select pin |
+| RFID RST Pin | MFRC522 reset pin |
+| LCD I2C Address | I2C address of the LCD module |
+| LED Pin | LED GPIO assignment |
+| Buzzer Pin | Active buzzer GPIO assignment |
 | Duplicate Interval | Two-second scan prevention interval |
 
-**Security:** Do not publish real Wi-Fi credentials or private network details in a public GitHub repository. Use placeholders or a local configuration file excluded through `.gitignore`.
+> **Security:** Do not publish real Wi-Fi credentials or private network details in a public GitHub repository. Use placeholders or a local configuration file excluded through `.gitignore`.
 
 ---
 
 ## 🚀 Installation and Upload
 
-\<details open>
-\<summary>\<b>Step 1 – Install Arduino IDE\</b>\</summary>
+<details open>
+<summary><b>Step 1 – Install Arduino IDE</b></summary>
 
 Install Arduino IDE on your computer.
 
-\</details>
+</details>
 
-\<details>
-\<summary>\<b>Step 2 – Install ESP32 Board Package\</b>\</summary>
+<details>
+<summary><b>Step 2 – Install ESP32 Board Package</b></summary>
 
 Open Arduino IDE and install the ESP32 board package through Boards Manager.
 
-\</details>
+</details>
 
-\<details>
-\<summary>\<b>Step 3 – Install Required Libraries\</b>\</summary>
+<details>
+<summary><b>Step 3 – Install Required Libraries</b></summary>
 
 Install the libraries required by the firmware, such as:
 
@@ -427,50 +419,50 @@ Install the libraries required by the firmware, such as:
 
 The exact external libraries depend on the `.ino` source file.
 
-\</details>
+</details>
 
-\<details>
-\<summary>\<b>Step 4 – Open the Arduino Firmware\</b>\</summary>
+<details>
+<summary><b>Step 4 – Open the Arduino Firmware</b></summary>
 
 Open the `.ino` firmware file from the `Arduino_Codes` folder.
 
-\</details>
+</details>
 
-\<details>
-\<summary>\<b>Step 5 – Configure the Board\</b>\</summary>
+<details>
+<summary><b>Step 5 – Configure the Board</b></summary>
 
 Select the appropriate ESP32 development board and COM port in Arduino IDE.
 
-\</details>
+</details>
 
-\<details>
-\<summary>\<b>Step 6 – Configure Wi-Fi and Flask Server\</b>\</summary>
+<details>
+<summary><b>Step 6 – Configure Wi-Fi and Flask Server</b></summary>
 
 Update the Wi-Fi credentials and Flask server address in the firmware configuration.
 
-\</details>
+</details>
 
-\<details>
-\<summary>\<b>Step 7 – Compile and Upload\</b>\</summary>
+<details>
+<summary><b>Step 7 – Compile and Upload</b></summary>
 
 Compile the firmware and upload it to the ESP32 board.
 
-\</details>
+</details>
 
-\<details>
-\<summary>\<b>Step 8 – Open Serial Monitor\</b>\</summary>
+<details>
+<summary><b>Step 8 – Open Serial Monitor</b></summary>
 
 Open the Arduino IDE Serial Monitor and select the baud rate configured in the firmware.
 
 Verify the initialization messages, RFID detection, Wi-Fi connection, and HTTP communication output.
 
-\</details>
+</details>
 
 ---
 
 ## 🧪 Testing and Verification
 
-Use the GitHub checkboxes below to track the firmware testing process.
+Use the GitHub checkboxes below to track the firmware testing process. You can tick them directly when viewing the README on GitHub.
 
 - [ ] ESP32 board detected by Arduino IDE.
 - [ ] Firmware compiles successfully.
@@ -495,8 +487,8 @@ Use the GitHub checkboxes below to track the firmware testing process.
 
 ## 🛠️ Troubleshooting
 
-\<details>
-\<summary>\<b>❌ RFID reader is not detected\</b>\</summary>
+<details>
+<summary><b>❌ RFID reader is not detected</b></summary>
 
 - Verify MFRC522 wiring.
 - Check SPI pin assignments.
@@ -504,30 +496,30 @@ Use the GitHub checkboxes below to track the firmware testing process.
 - Check the chip-select and reset connections.
 - Confirm the MFRC522 library installation.
 
-\</details>
+</details>
 
-\<details>
-\<summary>\<b>📟 LCD is not displaying information\</b>\</summary>
+<details>
+<summary><b>📟 LCD is not displaying information</b></summary>
 
 - Verify SDA and SCL connections.
 - Check the LCD I2C address.
 - Verify the LCD power supply.
 - Check the I2C library configuration.
 
-\</details>
+</details>
 
-\<details>
-\<summary>\<b>📡 ESP32 is not connecting to Wi-Fi\</b>\</summary>
+<details>
+<summary><b>📡 ESP32 is not connecting to Wi-Fi</b></summary>
 
 - Verify Wi-Fi SSID and password.
 - Check network availability.
 - Confirm the ESP32 is within Wi-Fi range.
 - Check the Serial Monitor for connection messages.
 
-\</details>
+</details>
 
-\<details>
-\<summary>\<b>🌐 Flask server is not receiving RFID data\</b>\</summary>
+<details>
+<summary><b>🌐 Flask server is not receiving RFID data</b></summary>
 
 - Verify the computer's local IPv4 address.
 - Check the Flask server IP configured in the firmware.
@@ -536,10 +528,10 @@ Use the GitHub checkboxes below to track the firmware testing process.
 - Check Windows Firewall settings.
 - Confirm that Flask is listening on a network-accessible interface.
 
-\</details>
+</details>
 
-\<details>
-\<summary>\<b>🔔 LED or buzzer is not working\</b>\</summary>
+<details>
+<summary><b>🔔 LED or buzzer is not working</b></summary>
 
 - Verify GPIO assignments.
 - Check wiring and power connections.
@@ -547,7 +539,7 @@ Use the GitHub checkboxes below to track the firmware testing process.
 - Verify the active buzzer type and control logic.
 - Check the firmware output for timer or GPIO-related errors.
 
-\</details>
+</details>
 
 ---
 
@@ -560,7 +552,7 @@ ESP32S3-RFID-Local-Dashboard/
 │
 ├── Arduino_Codes/
 │   ├── README.md
-│   └── ESP32_RFID_Firmware.ino
+│   └── <your_actual_firmware_filename>.ino
 │
 ├── Hardware_Connections/
 │   └── README.md
@@ -585,17 +577,26 @@ ESP32S3-RFID-Local-Dashboard/
 
 ## 🔗 Related Project Documentation
 
-| Project Module   | Documentation                                                                       |
-| ---------------- | ----------------------------------------------------------------------------------- |
-| Main Project     | [Project Overview](../README.md)                                                    |
-| Hardware Design  | [Hardware Connections](../Hardware_Connections/)                                    |
-| Python Backend   | [Python Flask Dashboard](../Python_Flask_Dashboard/)                                |
+| Project Module | Documentation |
+|---|---|
+| Main Project | [Project Overview](../README.md) |
+| Hardware Design | [Hardware Connections](../Hardware_Connections/) |
+| Python Backend | [Python Flask Dashboard](../Python_Flask_Dashboard/) |
 | Testing Evidence | [Serial Monitor and Dashboard Outputs](../Serial_Monitor_python_Dashboard_Outputs/) |
 
 ---
 
 ## 👨‍💻 Author
 
-\<p align="center">   \<b>Mahidhar Reddy\</b>\<br/>   Embedded Systems | ESP32 | RFID | Embedded C++ | Python | IoT   \<br/>\<br/>   \<a href="[https://github.com/Code-with-Mahidhar](https://github.com/Code-with-Mahidhar)">     \<img src="[https://img.shields.io/badge/GitHub-Code--with--Mahidhar-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Code--with--Mahidhar-black?style=for-the-badge\&logo=github)" />   \</a> \</p>
+<p align="center">
+  <b>Mahidhar Reddy</b><br />
+  Embedded Systems | ESP32 | RFID | Embedded C++ | Python | IoT<br /><br />
+  <a href="https://github.com/Code-with-Mahidhar">
+    <img src="https://img.shields.io/badge/GitHub-Code--with--Mahidhar-black?style=for-the-badge&logo=github" alt="GitHub profile" />
+  </a>
+</p>
 
-\<p align="center">   \<i>Developed as part of my self-learning and upskilling journey in Embedded Systems and IoT.\</i>\<br/>   \<b>Connecting Embedded Hardware with Python-Based Web Applications.\</b> \</p>
+<p align="center">
+  <i>Developed as part of my self-learning and upskilling journey in Embedded Systems and IoT.</i><br />
+  <b>Connecting Embedded Hardware with Python-Based Web Applications.</b>
+</p>

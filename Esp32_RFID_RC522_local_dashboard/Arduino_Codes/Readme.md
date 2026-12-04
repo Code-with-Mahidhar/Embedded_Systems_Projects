@@ -1,6 +1,6 @@
 # 🔧 Arduino Firmware – ESP32 RFID Monitoring System
 
-\<p align="center">
+<p align="center">
 &#x20; \<img src="[https://img.shields.io/badge/Platform-ESP32-red?style=for-the-badge&logo=espressif&logoColor=white](https://img.shields.io/badge/Platform-ESP32-red?style=for-the-badge\&logo=espressif\&logoColor=white)" />
 &#x20; \<img src="[https://img.shields.io/badge/Language-Embedded%20C%2B%2B-blue?style=for-the-badge&logo=cplusplus&logoColor=white](https://img.shields.io/badge/Language-Embedded%20C%2B%2B-blue?style=for-the-badge\&logo=cplusplus\&logoColor=white)" />
 &#x20; \<img src="[https://img.shields.io/badge/IDE-Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white](https://img.shields.io/badge/IDE-Arduino-00979D?style=for-the-badge\&logo=arduino\&logoColor=white)" />
